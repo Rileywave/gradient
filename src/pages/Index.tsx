@@ -10,7 +10,7 @@ const Index = () => {
   const [selectedGender, setSelectedGender] = useState<"male" | "female" | null>(null);
 
   const whatsappLink = "https://chat.whatsapp.com/CUPCwbosgJe2aWETMUMk1b";
-  const telegramLink = "https://t.me/TeamBluepay";
+  const telegramLink = "https://t.me/+xinELtZYTQFjNjJk";
 
   const handleStartChatting = () => {
     window.open(whatsappLink, "_blank", "noopener,noreferrer");
@@ -141,7 +141,7 @@ const Index = () => {
 
           {/* Footer */}
           <footer className="text-center text-sm text-gray-600 space-y-2">
-            <p>© 2025 Chixx9ja. All rights reserved.</p>
+            <p>© 2025 9ja. All rights reserved.</p>
             <a
               href="#privacy"
               className="text-primary font-semibold hover:underline focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded"
